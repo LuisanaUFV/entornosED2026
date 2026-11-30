@@ -38,7 +38,16 @@ public class Principal {
 		perro1.ladrar();
 		System.out.println(perro1.getInfo());
 		
-	
+		Perro perro2 = new Perro();
+		perro2.raza ="Pekinés";
+		perro2.tamanio = "mediano";
+		
+		perro2.edad = 4;
+		perro2.color = "negro";
+		perro2.dormir();
+		perro2.ladrar();
+		System.out.println(perro2.getInfo());	    
+		
 	}
 
 }

@@ -23,6 +23,7 @@ public class Principal {
 
 		// CONSTRUIR UN OBJETO PERRO
 		Perro perro1 = new Perro();
+		System.out.println("Paso 1");
 		
 		// USAMOS EL OBJETO PERRO
 		// Acceder a sus atributos
@@ -31,12 +32,13 @@ public class Principal {
 		perro1.edad = 2;
 		perro1.color = "blanco";
 		// Llamar o invocar sus métodos.
+		System.out.println("Paso 2");
+		
 		perro1.dormir();
 		perro1.ladrar();
 		System.out.println(perro1.getInfo());
 		
-		
-		
+	
 	}
 
 }

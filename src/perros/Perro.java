@@ -24,6 +24,10 @@ public class Perro {
 		System.out.println("Guau, guau, guau");
 	}
 	
+	public void comer() {
+		System.out.println("Ñam, ñam, ñam");
+	}
+	
 	public String getInfo() {
 		return "Soy el perro de raza: " + raza + ", tamaño: " + tamanio 
 				+ ", edad " + edad + " años y color " + color;

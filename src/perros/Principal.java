@@ -36,6 +36,7 @@ public class Principal {
 		
 		perro1.dormir();
 		perro1.ladrar();
+		perro1.comer();
 		System.out.println(perro1.getInfo());
 		
 		Perro perro2 = new Perro();
@@ -46,6 +47,7 @@ public class Principal {
 		perro2.color = "negro";
 		perro2.dormir();
 		perro2.ladrar();
+		perro2.comer();
 		System.out.println(perro2.getInfo());	    
 		
 	}

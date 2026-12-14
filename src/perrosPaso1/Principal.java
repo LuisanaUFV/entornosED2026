@@ -1,4 +1,4 @@
-package perros;
+package perrosPaso1;
 
 import java.util.Scanner;
 

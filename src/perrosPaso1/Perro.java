@@ -1,7 +1,8 @@
 package perrosPaso1;
 
  /*
-  * MOLDE DE LOS PERROS --> CAMBIOS
+  * MOLDE DE LOS PERROS --> CAMBIOS DESDE GITHUB
+  * Para probar cambios realizados en repositorios externos, en este caso, el centralizado
   */
 public class Perro {
   // ZONA DE ATRIBUTOS: CARACTERÍSTICAS --> raza, tamanio, edad, color
